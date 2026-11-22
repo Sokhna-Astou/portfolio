@@ -20,8 +20,28 @@
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Pinyon+Script&family=DM+Sans:wght@400;500&family=Space+Mono&display=swap"
       rel="stylesheet"
     />
+        <script>
+      // À chaque ouverture ou rechargement, on repart de l'accueil
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+      window.addEventListener("load", function () {
+        // Si l'adresse contient un #quelquechose, on l'enlève
+        if (window.location.hash) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+
+        // On remonte tout en haut, sans défilement doux
+        var html = document.documentElement;
+        html.style.scrollBehavior = "auto";
+        window.scrollTo(0, 0);
+        html.style.scrollBehavior = "";
+      });
+    </script>
 
     <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="vie.css" />
+        <link rel="stylesheet" href="magie.css" />
+
   </head>
   <body>
     <!-- ÉCRAN D'INTRO -->
@@ -515,7 +535,7 @@
 
     <script src="donnees.js"></script>
     <script src="script.js"></script>
-        <link rel="stylesheet" href="vie.css" />
             <script src="vie.js"></script>
+                <script src="magie.js"></script>
   </body>
 </html>
