@@ -23,7 +23,7 @@
   };
 
   const NOM = {
-      PETALES_MAX: 2600, // nombre maximum de pétales (baisse à 900 si le site ralentit)
+          PETALES_MAX: 5000, // nombre maximum de pétales (baisse à 900 si le site ralentit)
     RAYON_SOURIS: 60, // la zone où la souris repousse les pétales
     ATTENTE_DEPART: 1400, // le temps d'attente après l'intro, en millisecondes
   };
@@ -469,7 +469,8 @@
       for (let y = 0; y < hauteurCss; y += pas) {
         for (let x = 0; x < largeurCss; x += pas) {
                  if (pixels[(y * largeurCss + x) * 4 + 3] > 60) {
-            cibles.push({ x: x + aleatoire(-1, 1), y: y + aleatoire(-1, 1) });
+                       cibles.push({ x: x + aleatoire(-1.5, 1.5), y: y + aleatoire(-1.5, 1.5) });
+            cibles.push({ x: x + aleatoire(-1.5, 1.5), y: y + aleatoire(-1.5, 1.5) });
           }
         }
       }

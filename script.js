@@ -247,7 +247,7 @@ if (reduireMouvement) {
 } else {
   document.body.classList.add("chargement");
 
-  decoder(labelIntro, "ASTOU · ÉCLOSION", 1800);
+  decoder(labelIntro, "BIENVENUE", 1800);
 
   // --- Le comptage de 000 à 100 ---
   const debut = performance.now();

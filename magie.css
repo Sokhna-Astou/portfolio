@@ -67,14 +67,13 @@
   -webkit-mask-image: none;
   mask-image: none;
 }
-
 .nom-famille {
-  background: linear-gradient(180deg, var(--rose-doux) 0%, var(--petale) 55%, var(--lavande) 100%);
+  background: linear-gradient(180deg, rgba(255, 183, 197, 0.3), rgba(205, 180, 219, 0.05));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  -webkit-text-stroke: 0;
-  filter: drop-shadow(0 2px 8px rgba(18, 12, 28, 0.5)) drop-shadow(0 0 18px rgba(255, 183, 197, 0.3));
+  -webkit-text-stroke: 1.5px var(--petale);
+  filter: drop-shadow(0 2px 8px rgba(18, 12, 28, 0.5)) drop-shadow(0 0 18px rgba(255, 183, 197, 0.35));
   animation: none;
 }
 
